@@ -1,0 +1,20 @@
+{
+  "name": "affine-mcp-server",
+  "version": "2.13.0",
+  "description": "MCP server for AFFiNE document management",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "affine-mcp-server": "./index.js"
+  },
+  "keywords": ["mcp", "affine", "document", "knowledge-base"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "nanoid": "^5.1.6",
+    "socket.io-client": "^4.8.3",
+    "y-protocols": "^1.0.7",
+    "yjs": "^13.6.28"
+  }
+}
